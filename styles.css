@@ -1,0 +1,190 @@
+:root {
+    --primary-color: rgb(211, 124, 214);
+    --secondary-color: rgb(181, 9, 255);
+    --text-color: rgb(255, 255, 255);
+    --accent-color: rgb(255, 1, 158);
+}
+
+body,
+* {
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+#left-panel-title {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    width: 10vw;
+    height: 20vh;
+    left: 3px;
+    top: 30px;
+    justify-content: space-evenly;
+    height: 90vh;
+}
+
+.letter {
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+}
+
+#main-game {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 90vh;
+    width: 80vw;
+    background-color: var(--primary-color);
+    margin: auto;
+    margin-top: 5vh;
+    border-radius: 20px;
+}
+
+#instruction {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: auto;
+    background-color: var(--secondary-color);
+    border-radius: 20px;
+    height: 10vh;
+    margin-bottom: 5%;
+}
+
+#game-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 20vh;
+}
+
+#game-content {
+    display: flex;
+    align-items: center;
+    width: 70vw;
+    height: 70vh;
+    flex-direction: column;
+    margin-bottom: 10vh;
+}
+
+#game-content p {
+    font-size: 1.5rem;
+}
+
+#clock-sound-container {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    padding: 0 20px;
+    width: 90%;
+    margin-bottom: 5%;
+    height: fit-content;
+}
+
+#clock-sound-container span,
+#clock-sound-container button,
+#clock-sound-container p {
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#clock-container,
+#sound-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 40%;
+    border-radius: 20px;
+    background-color: var(--secondary-color);
+    height: 8vh;
+}
+
+#sound-controls button {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    width: 70px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#guessing-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 10vh;
+    width: 80%;
+}
+
+#guess-input {
+    width: 300px;
+    height: 30px;
+    font-size: 1.2rem;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    color: black;
+}
+
+#submit-btn {
+    padding: 5px 15px;
+    font-size: 1.2rem;
+    height: 40px;
+    width: 100px;
+    border-radius: 5px;
+    border: none;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+#feedback {
+    margin-bottom: 7vh;
+}
+
+#data {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    width: 80%;
+    height: 20vh;
+    background-color: var(--secondary-color);
+    border-radius: 20px;
+    margin-bottom: 5vh;
+}
+
+.data-container {
+    background-color: var(--accent-color);
+    height: 80%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+#next-page-container button {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    border: none;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    cursor: pointer;
+}

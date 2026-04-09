@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 4 - Part A</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <div id="left-panel-title">
+        <h1 class="letter">H</h1>
+        <h1 class="letter">O</h1>
+        <h1 class="letter">M</h1>
+        <h1 class="letter">E</h1>
+        <h1 class="letter">W</h1>
+        <h1 class="letter">O</h1>
+        <h1 class="letter">R</h1>
+        <h1 class="letter">K</h1>
+        <h1 class="letter"> </h1>
+        <h1 class="letter"> </h1>
+        <h1 class="letter">4</h1>
+    </div>
+
+    <div id="main-game">
+        <div id="game-title">
+            <h1>Number Guessing Game</h1>
+        </div>
+
+        <div id="game-content">
+            <div id="instruction">
+                <p>Guess a number between 1 and 100:</p>
+            </div>
+
+            <div id="clock-sound-container">
+                <div id="clock-container">
+                    <span>Clock</span>
+                    <p id="clock">00:00:00</p>
+                </div>
+                <div id="sound-controls">
+                    <span>Sound</span>
+                    <button id="sound-toggle">Off</button>
+                </div>
+            </div>
+
+            <div id="guessing-div">
+                <input type="number" id="guess-input" placeholder="Enter your guess">
+                <button id="submit-btn">Guess</button>
+            </div>
+
+            <div id="feedback">
+                <p>Take a guess to begin!</p>
+            </div>
+
+            <div id="data">
+                <div id="guesses-left-container" class="data-container">
+                    <span>Guesses Left</span>
+                    <p id="guesses-left-value">10</p>
+                </div>
+
+                <div id="win-counter-container" class="data-container">
+                    <span>Wins</span>
+                    <p id="wins-value">0</p>
+                </div>
+
+                <div id="rounds-played-container" class="data-container">
+                    <span>Rounds Played</span>
+                    <p id="rounds-played-value">0</p>
+
+                </div>
+            </div>
+
+            <div id="next-page-container">
+                <button id="next-page-btn" onclick="window.location.href='./pages/memoryGame.html'">Go to Memory Game</button>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
