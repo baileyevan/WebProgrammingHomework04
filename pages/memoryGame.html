@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 4 - Part B</title>
+    <link rel="stylesheet" href="../css/memoryGameStyle.css">
+</head>
+
+<body>
+
+    <div id="left-panel-title">
+        <h1 class="letter">H</h1>
+        <h1 class="letter">O</h1>
+        <h1 class="letter">M</h1>
+        <h1 class="letter">E</h1>
+        <h1 class="letter">W</h1>
+        <h1 class="letter">O</h1>
+        <h1 class="letter">R</h1>
+        <h1 class="letter">K</h1>
+        <h1 class="letter"> </h1>
+        <h1 class="letter"> </h1>
+        <h1 class="letter">4</h1>
+    </div>
+
+    <div id="main-memory-game-container">
+
+        <div id="game-info">
+            <h1>Memory Game</h1>
+            <p>Click on the cards to find matching pairs. Try to remember the positions of the cards!</p>
+        </div>
+
+        <div id="settings-container">
+            <div>
+                <label for="difficulty">Select Difficulty:</label>
+                <select id="difficulty">
+                    <option value="easy">Hard (3 Seconds)</option>
+                    <option value="medium">Medium (5 Seconds)</option>
+                    <option value="hard">Easy (8 Seconds)</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="numOfPairs">Number of Pairs:</label>
+                <select id="numOfPairs">
+                    <option value="8">8 Pairs</option>
+                    <option value="10">10 Pairs</option>
+                    <option value="12">12 Pairs</option>
+                </select>
+            </div>
+            <div>
+                <button id="start-game-btn">Start Game</button>
+            </div>
+            <div>
+                <spam id="timer"></spam>
+            </div>
+
+        </div>
+        <div>
+            <h4 id="current-score">Score: 0</h4>
+        </div>
+        <div id="grid-container">
+
+        </div>
+
+        <div>
+            <button id="reset-game-btn">Reset Game</button>
+        </div>
+
+        <div id="save-game-data">
+            <div>
+                <label for="name" id="playerName">Player Name:</label>
+                <input type="text" id="name">
+            </div>
+            <div>
+                <button id="submit-score-btn">Submit Score</button>
+            </div>
+
+        </div>
+
+
+
+    </div>
+    <div id="scoreboard">
+        <div id="scoreboard-header">
+            <h2>Scoreboard</h2>
+            <button id="refresh-scores">Refresh Scores</button>
+
+        </div>
+        <ul id="score-list">
+
+        </ul>
+
+    </div>
+
+
+    <script src="../js/memoryGame.js"></script>
+</body>
+
+</html>
